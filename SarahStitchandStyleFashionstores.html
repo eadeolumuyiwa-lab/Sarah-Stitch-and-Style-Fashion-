@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sarah Stitch and Style</title>
+<style>
+:root{--sky:#83d0f1;--pale:#e6f7ff;--navy:#062b5c;--gold:#d5a63d;--white:#fff}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--navy);background:var(--pale)}
+header{background:var(--navy);color:white;padding:18px 7%;display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;border-bottom:4px solid var(--gold)}
+.brand{font-family:Georgia,serif;font-size:25px;font-weight:bold;color:white;text-decoration:none}
+.brand span{color:#f0c75e;font-style:italic}
+nav{display:flex;gap:20px;flex-wrap:wrap}
+nav a{color:white;text-decoration:none;font-weight:bold}
+nav a:hover{color:#f0c75e}
+.hero{padding:55px 7%;display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center;background:linear-gradient(135deg,#8bd7f5 0%,#dff7ff 55%,#5eb9e4 100%)}
+.tag{letter-spacing:3px;text-transform:uppercase;font-size:12px;font-weight:bold;color:#805a10}
+h1{font: bold clamp(42px,6vw,68px)/1.08 Georgia,serif;margin:12px 0;color:var(--navy)}
+h1 em{color:#a87916}
+.hero p{font-size:18px;line-height:1.7}
+.poster{width:100%;max-width:460px;justify-self:center;border:5px solid var(--gold);border-radius:15px;box-shadow:0 18px 40px #062b5c44;display:block}
+.btn{display:inline-block;background:var(--navy);color:white;text-decoration:none;padding:14px 24px;border:2px solid var(--gold);border-radius:6px;font-weight:bold;margin-top:12px}
+.btn:hover{background:#12477f}
+section{padding:65px 7%;text-align:center}
+.about{background:white}
+h2{font: bold clamp(30px,4vw,42px) Georgia,serif;margin:10px 0 18px;color:var(--navy)}
+.about p{max-width:780px;margin:auto;font-size:17px;line-height:1.8}
+.services{background:linear-gradient(180deg,#e8f8ff,#c6edff)}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px;text-align:left}
+.card{background:white;border:2px solid var(--gold);border-radius:12px;padding:27px;box-shadow:0 10px 25px #062b5c18}
+.card .number{font-size:13px;letter-spacing:2px;color:#a87916;font-weight:bold}
+.card h3{font: bold 23px Georgia,serif;color:var(--navy)}
+.card p{line-height:1.65}
+.contact{background:var(--navy);color:white;border-top:5px solid var(--gold)}
+.contact h2{color:white}.contact .tag{color:#f4d27f}
+.contact .btn{background:white;color:var(--navy)}
+.contact small{display:block;margin-top:12px;color:#d9efff}
+footer{background:#041b39;color:white;padding:20px 7%;display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
+@media(max-width:760px){.hero{grid-template-columns:1fr;padding:38px 6%}.poster{max-width:380px}.cards{grid-template-columns:1fr}header{align-items:flex-start;flex-direction:column}nav{gap:13px}section{padding:48px 6%}}
+</style>
+</head>
+<body>
+<header>
+<a class="brand" href="#home">Sarah <span>Stitch</span> and Style</a>
+<nav><a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+</header>
+<main>
+<div class="hero" id="home">
+<div><div class="tag">Style that speaks • Quality that lasts</div>
+<h1>Beautiful outfits.<br><em>Perfectly stitched.</em></h1>
+<p>We deal with all kinds of female native and bridal outfits. Every design is made with care, quality fabrics and a neat finish.</p>
+<a class="btn" href="#contact">Contact the Designer</a></div>
+<img class="poster" src="images/brand-poster.jpg" alt="Sarah Stitch and Style brand poster">
+</div>
+<section class="about" id="about"><div class="tag">About our brand</div><h2>Stitched with passion, made for you</h2>
+<p>Sarah Stitch and Style is a fashion and tailoring brand dealing with all kinds of female native and bridal wear. We aim to deliver excellent craftsmanship, quality fabrics, perfect finishing and elegant styles for every special occasion.</p></section>
+<section class="services" id="services"><div class="tag">What we do</div><h2>Our Services</h2>
+<div class="cards">
+<article class="card"><div class="number">SERVICE 01</div><h3>Female Native Wear</h3><p>Elegant traditional outfits tailored to your preferred design and occasion.</p></article>
+<article class="card"><div class="number">SERVICE 02</div><h3>Bridal Outfits</h3><p>Special bridal looks created with care and attention to every detail.</p></article>
+<article class="card"><div class="number">SERVICE 03</div><h3>Custom Styling</h3><p>Personalised fashion designs with a focus on fitting, comfort and style.</p></article>
+</div></section>
+<section class="contact" id="contact"><div class="tag">Let's create your look</div><h2>Ready for a beautiful fit?</h2>
+<p>Contact Sarah Stitch and Style to discuss your outfit.</p><p><strong>Director: Oluwatoyin Adeolumuyiwa</strong></p>
+<a class="btn" href="https://wa.me/2347025095690" target="_blank" rel="noopener">Open WhatsApp</a>
+<small>Chat with Sarah Stitch and Style on WhatsApp.</small></section>
+</main>
+<footer><span>© <span id="year"></span> Sarah Stitch and Style</span><span>Female Native and Bridal Wear</span></footer>
+<script>document.getElementById("year").textContent=new Date().getFullYear();</script>
+</body>
+</html>
